@@ -6,11 +6,15 @@
       <list>
         <option value="$PROJECT_DIR$/security-service/pom.xml" />
         <option value="$PROJECT_DIR$/service_security/pom.xml" />
+        <option value="$PROJECT_DIR$/user_service/pom.xml" />
+        <option value="$PROJECT_DIR$/Microservice_Security/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">
       <set>
         <option value="$PROJECT_DIR$/security-service/pom.xml" />
+        <option value="$PROJECT_DIR$/service_security/pom.xml" />
+        <option value="$PROJECT_DIR$/user_service/pom.xml" />
       </set>
     </option>
   </component>
